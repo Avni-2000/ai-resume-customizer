@@ -1,1 +1,1 @@
-# create resume using gemini API key
+# Customize resume using gemini 
